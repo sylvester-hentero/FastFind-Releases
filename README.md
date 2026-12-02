@@ -1,18 +1,21 @@
 # FastFind — Official Windows Releases
 
-[![Latest Release](https://img.shields.io/github/v/release/sylvester-hentero/FastFind-Releases?label=Download%20Latest&style=for-the-badge&color=2563eb)](https://github.com/sylvester-hentero/FastFind-Releases/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0078d4?style=for-the-badge)](https://github.com/sylvester-hentero/FastFind-Releases/releases/latest)
-[![Telemetry](https://img.shields.io/badge/Telemetry%20%26%20Ads-Zero-16a34a?style=for-the-badge)](https://github.com/sylvester-hentero/FastFind-Releases/releases/latest)
+[![Download Page](https://img.shields.io/badge/Download%20Page-sylvester--hentero.github.io-2563eb?style=for-the-badge)](https://sylvester-hentero.github.io/FastFind-Releases/)
+[![Latest Release](https://img.shields.io/github/v/release/sylvester-hentero/FastFind-Releases?label=Latest%20Version&style=for-the-badge&color=0f766e)](https://sylvester-hentero.github.io/FastFind-Releases/)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0078d4?style=for-the-badge)](https://sylvester-hentero.github.io/FastFind-Releases/)
+[![Telemetry](https://img.shields.io/badge/Telemetry%20%26%20Ads-Zero-16a34a?style=for-the-badge)](https://sylvester-hentero.github.io/FastFind-Releases/)
 
 **FastFind** is a fast, lightweight, all-in-one Windows 10/11 desktop utility combining **instant NTFS file search**, **multi-criteria duplicate finding**, **interactive disk usage analysis**, and a **transparent, safety-first Windows Optimizer & Cleaner** — with zero ads, zero telemetry, and zero paywalls.
 
-> **Note:** This repository hosts **official compiled Windows releases and tester downloads only**.
+> **Note:** This repository hosts **official compiled Windows releases and tester downloads only** — no application source code is published here.
 
 ---
 
 ## Download FastFind
 
-Visit the **[Latest Release](https://github.com/sylvester-hentero/FastFind-Releases/releases/latest)** page and choose the package that best fits your setup:
+### **[Open the Clean Download Page →](https://sylvester-hentero.github.io/FastFind-Releases/)**
+
+The download page automatically displays the latest version with direct download buttons for each Windows package (or browse all versions on the [GitHub Releases](https://github.com/sylvester-hentero/FastFind-Releases/releases/latest) page):
 
 | Package | File Pattern | Best For |
 | :--- | :--- | :--- |
