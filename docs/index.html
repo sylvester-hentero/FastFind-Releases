@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FastFind — Instant Windows Search, Disk Analyzer &amp; Safe Optimizer</title>
+  <meta name="description" content="Download FastFind for Windows 10/11 (x64) — Portable ZIP, NSIS Installer, or MSI. Instant NTFS file search, duplicate finder, disk usage treemap, and transparent Windows cleaner &amp; optimizer." />
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --panel: #121826;
+      --elevated: #192235;
+      --border: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(148, 163, 184, 0.30);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --emerald: #10b981;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(1200px 600px at 50% -120px, rgba(59, 130, 246, 0.18), transparent 65%), var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.01em;
+    }
+    .brand-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: #fff;
+      box-shadow: 0 6px 20px rgba(59, 130, 246, 0.35);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--text); }
+
+    .hero {
+      text-align: center;
+      padding: 64px 0 36px;
+    }
+    .pill-row {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      background: rgba(59, 130, 246, 0.14);
+      color: #93c5fd;
+      border: 1px solid rgba(59, 130, 246, 0.32);
+    }
+    .pill.green {
+      background: rgba(16, 185, 129, 0.12);
+      color: #6ee7b7;
+      border-color: rgba(16, 185, 129, 0.30);
+    }
+    h1 {
+      margin: 0 auto 14px;
+      max-width: 780px;
+      font-size: clamp(2rem, 4.5vw, 3.1rem);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+    }
+    .subtitle {
+      margin: 0 auto 30px;
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .download-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin: 28px 0 18px;
+      text-align: left;
+    }
+    .dl-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: border-color 0.18s ease, transform 0.18s ease;
+    }
+    .dl-card:hover {
+      border-color: rgba(59, 130, 246, 0.55);
+      transform: translateY(-2px);
+    }
+    .dl-card.featured {
+      border-color: rgba(59, 130, 246, 0.55);
+      background: linear-gradient(180deg, rgba(59, 130, 246, 0.11), var(--panel) 55%);
+    }
+    .dl-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--elevated);
+      color: #93c5fd;
+      margin-bottom: 8px;
+    }
+    .dl-card.featured .dl-tag {
+      background: var(--accent);
+      color: #fff;
+    }
+    .dl-title {
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin: 0 0 6px;
+    }
+    .dl-desc {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .dl-meta {
+      margin-top: 10px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      word-break: break-all;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 11px 16px;
+      border-radius: 9px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: 1px solid var(--border-strong);
+      background: var(--elevated);
+      color: var(--text);
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: #22304a; }
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .btn.primary:hover { background: var(--accent-hover); }
+
+    .checksum-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      border-radius: 10px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .checksum-bar a {
+      color: #93c5fd;
+      font-weight: 600;
+    }
+    .checksum-bar a:hover { text-decoration: underline; }
+
+    section {
+      padding: 36px 0;
+    }
+    h2 {
+      font-size: 1.45rem;
+      letter-spacing: -0.015em;
+      margin: 0 0 18px;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      color: var(--text);
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .notes-box {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px 24px;
+      font-size: 0.92rem;
+      color: #cbd5e1;
+      white-space: pre-wrap;
+      max-height: 420px;
+      overflow-y: auto;
+    }
+    .notice {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.28);
+      border-radius: 12px;
+      padding: 16px 20px;
+      font-size: 0.9rem;
+      color: #fde68a;
+    }
+    .notice strong { color: #fef3c7; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    footer a { color: #93c5fd; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="brand-icon">FF</div>
+        <span>FastFind</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#downloads">Downloads</a>
+        <a href="#features">Features</a>
+        <a href="#whats-new">Release Notes</a>
+        <a href="https://github.com/sylvester-hentero/FastFind-Releases/issues" target="_blank" rel="noopener">Report Issue</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="downloads">
+        <div class="pill-row">
+          <span class="pill" id="version-pill">Latest: v0.15.0</span>
+          <span class="pill green">Windows 10 / 11 (x64) · Zero Ads · Zero Telemetry</span>
+        </div>
+        <h1>Instant File Search, Disk Analysis &amp; Safe Windows Optimization</h1>
+        <p class="subtitle">
+          One fast, lightweight native Windows utility combining sub-20ms NTFS file search, duplicate finding, interactive disk treemaps, and a transparent PC cleaner &amp; optimizer.
+        </p>
+
+        <div class="download-grid">
+          <div class="dl-card featured">
+            <div>
+              <span class="dl-tag">Recommended for Testers</span>
+              <h3 class="dl-title">Portable (ZIP)</h3>
+              <p class="dl-desc">No installation required. Unzip anywhere and run <strong>FastFind.exe</strong> immediately.</p>
+              <div class="dl-meta" id="portable-meta">FastFind-v0.15.0-Windows-x64-Portable.zip · 7.6 MB</div>
+            </div>
+            <a class="btn primary" id="btn-portable" href="https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v0.15.0/FastFind-v0.15.0-Windows-x64-Portable.zip">
+              Download Portable (.zip)
+            </a>
+          </div>
+
+          <div class="dl-card">
+            <div>
+              <span class="dl-tag">Desktop Installer</span>
+              <h3 class="dl-title">Windows Installer (.exe)</h3>
+              <p class="dl-desc">Standard NSIS installer with Start Menu shortcut. Installs for current user — no admin required.</p>
+              <div class="dl-meta" id="nsis-meta">FastFind_0.15.0_x64-setup.exe · 5.1 MB</div>
+            </div>
+            <a class="btn" id="btn-nsis" href="https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v0.15.0/FastFind_0.15.0_x64-setup.exe">
+              Download Installer (.exe)
+            </a>
+          </div>
+
+          <div class="dl-card">
+            <div>
+              <span class="dl-tag">Enterprise / MSI</span>
+              <h3 class="dl-title">MSI Package (.msi)</h3>
+              <p class="dl-desc">Standard Microsoft Installer package for managed machines and automated deployment.</p>
+              <div class="dl-meta" id="msi-meta">FastFind_0.15.0_x64_en-US.msi · 7.5 MB</div>
+            </div>
+            <a class="btn" id="btn-msi" href="https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v0.15.0/FastFind_0.15.0_x64_en-US.msi">
+              Download MSI (.msi)
+            </a>
+          </div>
+        </div>
+
+        <div class="checksum-bar">
+          <span id="release-date">Published: Latest Release · Built-in auto-update alerts enabled</span>
+          <span>
+            <a id="btn-checksums" href="https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v0.15.0/SHA256SUMS.txt">SHA256SUMS.txt</a>
+            &nbsp;·&nbsp;
+            <a href="https://github.com/sylvester-hentero/FastFind-Releases/issues/new" target="_blank" rel="noopener">Submit Tester Feedback</a>
+          </span>
+        </div>
+      </section>
+
+      <section id="features">
+        <h2>Everything You Need in One Fast Utility</h2>
+        <div class="feature-grid">
+          <div class="card">
+            <h3>Instant NTFS &amp; Content Search</h3>
+            <p>Direct <code>$MFT</code> scanning + live USN updates, Smart Noise Filter Profiles (Clean / Personal / Developer / Everything), full-text PDF/Office search, Space Quick Look, Preview Pane, and F2 Batch Rename.</p>
+          </div>
+          <div class="card">
+            <h3>Honest PC Health Check &amp; Cleaner</h3>
+            <p>50+ safe Windows, Recycle Bin, GPU shader, browser &amp; desktop app cleaners with Running-Browser Guard, Custom Folders, Exclusions, and Lifetime Space Freed tracking. Zero scareware.</p>
+          </div>
+          <div class="card">
+            <h3>Free Software Updater &amp; Uninstaller</h3>
+            <p>Update apps silently via Microsoft <code>winget</code>, remove Windows Store bloatware safely with core protection badges, and clean orphaned leftovers automatically.</p>
+          </div>
+          <div class="card">
+            <h3>Performance, Privacy &amp; Storage Pro</h3>
+            <p>App Sleeper, third-party Services Manager (with snapshot/restore), 12 reversible Windows Privacy/UX tweaks, S.M.A.R.T. Drive Health, Restore Points, SSD-Aware Shredder &amp; Scheduled Auto-Clean.</p>
+          </div>
+          <div class="card">
+            <h3>Multi-Criteria Duplicate Finder</h3>
+            <p>Staged zero-waste hashing (<code>xxh3_128</code> / <code>BLAKE3</code>), perceptual similar-image detection, OneDrive placeholder protection, and verified NTFS hard-link replacement.</p>
+          </div>
+          <div class="card">
+            <h3>Disk Usage Treemap &amp; UI Scale</h3>
+            <p>Instant logical &amp; allocated folder sizing with 60fps HiDPI treemap, plus global UI scaling (90%–140%) via status bar controls or <code>Ctrl + / - / 0</code>.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="whats-new">
+        <h2 id="notes-heading">Latest Release Notes</h2>
+        <div class="notes-box" id="release-notes">Loading latest release notes…</div>
+      </section>
+
+      <section>
+        <div class="notice">
+          <strong>Tester Tip — Windows SmartScreen &amp; Administrator Mode:</strong>
+          Preview builds are not yet EV code-signed, so Windows Defender SmartScreen may display <em>"Windows protected your PC"</em> on first launch — verify the hash in <code>SHA256SUMS.txt</code> and click <strong>More info → Run anyway</strong>. Running as Administrator unlocks 1–3 second raw NTFS <code>$MFT</code> indexing, real-time USN updates, S.M.A.R.T. counters, and Restore Points.
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 FastFind · Official Windows Tester Downloads</span>
+      <span>Auto-synced with latest published release · <a href="https://github.com/sylvester-hentero/FastFind-Releases/issues" target="_blank" rel="noopener">Feedback &amp; Bug Reports</a></span>
+    </footer>
+  </div>
+
+  <script>
+    (async function loadLatestRelease() {
+      const API = "https://api.github.com/repos/sylvester-hentero/FastFind-Releases/releases/latest";
+      const fmtMb = (bytes) => (bytes / (1024 * 1024)).toFixed(1) + " MB";
+      try {
+        const res = await fetch(API, { headers: { Accept: "application/vnd.github+json" } });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const rel = await res.json();
+        const tag = rel.tag_name || "v0.15.0";
+        const assets = Array.isArray(rel.assets) ? rel.assets : [];
+
+        document.getElementById("version-pill").textContent = "Latest: " + tag;
+        document.getElementById("notes-heading").textContent = "What's New in " + tag;
+        if (rel.published_at) {
+          const dt = new Date(rel.published_at).toLocaleDateString(undefined, {
+            year: "numeric", month: "short", day: "numeric"
+          });
+          document.getElementById("release-date").textContent =
+            "Published: " + dt + " (" + tag + ") · Built-in auto-update alerts enabled";
+        }
+
+        const bindAsset = (pred, btnId, metaId) => {
+          const a = assets.find((x) => pred((x.name || "").toLowerCase()));
+          if (!a) return;
+          const btn = document.getElementById(btnId);
+          if (btn) btn.href = a.browser_download_url;
+          if (metaId) {
+            const meta = document.getElementById(metaId);
+            if (meta) meta.textContent = a.name + " · " + fmtMb(a.size || 0);
+          }
+        };
+
+        bindAsset((n) => n.includes("portable") && n.endsWith(".zip"), "btn-portable", "portable-meta");
+        bindAsset((n) => n.endsWith("-setup.exe"), "btn-nsis", "nsis-meta");
+        bindAsset((n) => n.endsWith(".msi"), "btn-msi", "msi-meta");
+        bindAsset((n) => n === "sha256sums.txt", "btn-checksums", null);
+
+        const notesEl = document.getElementById("release-notes");
+        notesEl.textContent = (rel.body || "No release notes provided.").trim();
+      } catch (err) {
+        document.getElementById("release-notes").textContent =
+          "FastFind v0.15.0 — Complete 5-phase Windows Optimizer & Cleaner suite, Free winget Software Updater, Windows Store Bloatware Remover, App Sleeper, Services Manager, 12 Reversible Privacy/UX Tweaks, SSD-Aware Shredder, S.M.A.R.T. Drive Health, Scheduled Auto-Clean, and Automatic Update Detection.";
+      }
+    })();
+  </script>
+</body>
+</html>
