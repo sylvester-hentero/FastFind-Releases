@@ -1,12 +1,12 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Instant Windows NTFS $MFT file search, Disk Usage treemap, Duplicate Finder, Undelete & PC Optimizer with companion ff CLI.",
   "homepage": "https://sylvester-hentero.github.io/FastFind-Releases/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v2.2.0/FastFind-v2.2.0-Windows-x64-Portable.zip",
-      "hash": "fc827a88039e254c6bf61b6220c22a36164c87b9c203a1a343340c05c92d8e30"
+      "url": "https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v2.3.0/FastFind-v2.3.0-Windows-x64-Portable.zip",
+      "hash": "a8ad44c61d9dc10ba61457ed9be175f0efbe17bdf8880371688019baa4614a20"
     }
   },
   "bin": [
