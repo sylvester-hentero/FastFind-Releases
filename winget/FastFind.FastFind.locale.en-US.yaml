@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+PackageIdentifier: FastFind.FastFind
+PackageVersion: 1.8.0
+PackageLocale: en-US
+Publisher: FastFind Contributors
+PublisherUrl: https://sylvester-hentero.github.io/FastFind-Releases/
+PackageName: FastFind
+PackageUrl: https://sylvester-hentero.github.io/FastFind-Releases/
+License: MIT
+ShortDescription: Instant Windows NTFS file search, Disk Usage treemap, Duplicate Finder, Undelete & PC Optimizer.
+Tags:
+  - search
+  - ntfs
+  - disk-usage
+  - cleaner
+  - optimizer
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
