@@ -339,7 +339,7 @@
     <main>
       <section class="hero" id="downloads">
         <div class="pill-row">
-          <span class="pill" id="version-pill">Latest: v2.1.0</span>
+          <span class="pill" id="version-pill">Latest: v3.0.0</span>
           <span class="pill green">Windows 10 / 11 (x64) · 100% Free · Zero Ads · Zero Telemetry</span>
         </div>
         <h1>The Total Windows PC Suite — Instant Search, Diagnostics, Repair &amp; Deep Reclaim</h1>
@@ -353,9 +353,9 @@
               <span class="dl-tag">Recommended Installer</span>
               <h3 class="dl-title">Windows Installer (.exe)</h3>
               <p class="dl-desc">NSIS desktop installer with Start Menu shortcut and 1-click Minisign in-app auto-updates.</p>
-              <div class="dl-meta" id="nsis-meta">FastFind_2.1.0_x64-setup.exe · 8.8 MB</div>
+              <div class="dl-meta" id="nsis-meta">FastFind_3.0.0_x64-setup.exe · 8.8 MB</div>
             </div>
-            <a class="btn primary" id="btn-nsis" href="https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v2.1.0/FastFind_2.1.0_x64-setup.exe">
+            <a class="btn primary" id="btn-nsis" href="https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v3.0.0/FastFind_3.0.0_x64-setup.exe">
               Download Installer (.exe)
             </a>
           </div>
@@ -365,9 +365,9 @@
               <span class="dl-tag">Portable + CLI + Service</span>
               <h3 class="dl-title">Portable (ZIP)</h3>
               <p class="dl-desc">No installation required. Includes <strong>FastFind.exe</strong>, <strong>ff.exe</strong> CLI, and optional <strong>fastfind-svc.exe</strong>.</p>
-              <div class="dl-meta" id="portable-meta">FastFind-v2.1.0-Windows-x64-Portable.zip · 20.1 MB</div>
+              <div class="dl-meta" id="portable-meta">FastFind-v3.0.0-Windows-x64-Portable.zip · 21.0 MB</div>
             </div>
-            <a class="btn" id="btn-portable" href="https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v2.1.0/FastFind-v2.1.0-Windows-x64-Portable.zip">
+            <a class="btn" id="btn-portable" href="https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v3.0.0/FastFind-v3.0.0-Windows-x64-Portable.zip">
               Download Portable (.zip)
             </a>
           </div>
@@ -377,9 +377,9 @@
               <span class="dl-tag">Enterprise / MSI</span>
               <h3 class="dl-title">MSI Package (.msi)</h3>
               <p class="dl-desc">Standard Microsoft Installer package for managed machines and automated deployment.</p>
-              <div class="dl-meta" id="msi-meta">FastFind_2.1.0_x64_en-US.msi · 12.5 MB</div>
+              <div class="dl-meta" id="msi-meta">FastFind_3.0.0_x64_en-US.msi · 12.5 MB</div>
             </div>
-            <a class="btn" id="btn-msi" href="https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v2.1.0/FastFind_2.1.0_x64_en-US.msi">
+            <a class="btn" id="btn-msi" href="https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v3.0.0/FastFind_3.0.0_x64_en-US.msi">
               Download MSI (.msi)
             </a>
           </div>
@@ -393,7 +393,7 @@
         <div class="checksum-bar">
           <span id="release-date">Published: Latest Release · Minisign signed in-app auto-updates active</span>
           <span>
-            <a id="btn-checksums" href="https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v2.1.0/SHA256SUMS.txt">SHA256SUMS.txt</a>
+            <a id="btn-checksums" href="https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v3.0.0/SHA256SUMS.txt">SHA256SUMS.txt</a>
             &nbsp;·&nbsp;
             <a href="https://github.com/sylvester-hentero/FastFind-Releases/releases" target="_blank" rel="noopener">All Releases</a>
             &nbsp;·&nbsp;
@@ -439,7 +439,7 @@
             <thead>
               <tr>
                 <th>Capability</th>
-                <th>FastFind v2.1</th>
+                <th>FastFind v3.0</th>
                 <th>CCleaner Pro</th>
               </tr>
             </thead>
@@ -511,7 +511,7 @@
         const res = await fetch(API, { headers: { Accept: "application/vnd.github+json" } });
         if (!res.ok) throw new Error("HTTP " + res.status);
         const rel = await res.json();
-        const tag = rel.tag_name || "v2.1.0";
+        const tag = rel.tag_name || "v3.0.0";
         const assets = Array.isArray(rel.assets) ? rel.assets : [];
 
         document.getElementById("version-pill").textContent = "Latest: " + tag;
@@ -544,7 +544,7 @@
         notesEl.textContent = (rel.body || "No release notes provided.").trim();
       } catch (err) {
         document.getElementById("release-notes").textContent =
-          "FastFind v2.1.0 — Total PC Suite: System Insight & Disk Benchmark, Guided Windows Repair & DNS/Hosts Toolkit, Sandboxed winapp2.ini & WSL2/Docker .vhdx Compactor, Stale Hunters, Lossless Photo Scrubber, Burst Sharpness Wizard, Optional Background Index Service, Real-Time Uninstall Watcher, Boost HUD, and 100% Local Smart Advisor.";
+          "FastFind v3.0.0 — Autopilot, Local-First Fleet Dashboard, Community Rules SDK, Diagnostics Pro (Boot/Shutdown, BSOD Minidump, Reliability History, Read-Only Driver Inspector, Autoruns), 6-Language i18n + WCAG AAA High Contrast, Real SCM FastFindSvc Background Service, System Insight, Guided Repair, and Total PC Optimizer.";
       }
     })();
   </script>
