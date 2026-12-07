@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
 PackageIdentifier: FastFind.FastFind
-PackageVersion: 2.4.0
+PackageVersion: 3.0.0
 Platform:
   - Windows.Desktop
 MinimumOSVersion: 10.0.19041.0
@@ -12,12 +12,12 @@ Installers:
   - Architecture: x64
     InstallerType: nullsoft
     Scope: user
-    InstallerUrl: https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v2.4.0/FastFind_2.4.0_x64-setup.exe
-    InstallerSha256: AAE951D6E9923ADEB3A6D8AA4A96FBE9A886E4EED37DA7182E0E191FC9B73BA1
+    InstallerUrl: https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v3.0.0/FastFind_3.0.0_x64-setup.exe
+    InstallerSha256: 0AE10E57C05CD4D1F5AFDA4FB6BD12181646715E1F1B4284C6ACFFFE6332AFCD
   - Architecture: x64
     InstallerType: msi
     Scope: machine
-    InstallerUrl: https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v2.4.0/FastFind_2.4.0_x64_en-US.msi
-    InstallerSha256: 44E309E7FF6BFD7B23F29D6DAD12D2BC5E99502827C50D22810024FA4DB4556C
+    InstallerUrl: https://github.com/sylvester-hentero/FastFind-Releases/releases/download/v3.0.0/FastFind_3.0.0_x64_en-US.msi
+    InstallerSha256: EE0BED8AAA2C5B36B343FB3A27E29FB80571CE6BB05995025502AF74EE0917D3
 ManifestType: installer
 ManifestVersion: 1.6.0
